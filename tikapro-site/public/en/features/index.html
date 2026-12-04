@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<head>
     
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J79PPSRWJ2"></script>
     <script>
@@ -15,14 +15,14 @@
     <meta name="description" content="Explore TikaPro features: invoicing, accounting reports, bank reconciliation, expense management, inventory, purchase orders, and API integrations.">
     <meta name="keywords" content="accounting software features, invoicing software, bank reconciliation, expense management, accounting reports, purchase order software, inventory management, financial project tracking, open API integration, TikaPro">
     <meta name="author" content="PT Tika Data Teknologi">
-    <link rel="canonical" href="http://localhost:1313/en/features/">
+    <link rel="canonical" href="https://tikapro.id/en/features/">
     
-    <link rel="alternate" hreflang="id" href="http://localhost:1313/id/features/">
+    <link rel="alternate" hreflang="id" href="https://tikapro.id/id/features/">
     
-    <link rel="alternate" hreflang="en" href="http://localhost:1313/en/features/">
+    <link rel="alternate" hreflang="en" href="https://tikapro.id/en/features/">
     
     
-    <link rel="alternate" hreflang="x-default" href="http://localhost:1313/en/features/">
+    <link rel="alternate" hreflang="x-default" href="https://tikapro.id/en/features/">
     
 
     
@@ -34,10 +34,10 @@
 
     
     <meta property="og:type" content="website">
-    <meta property="og:url" content="http://localhost:1313/en/features/">
+    <meta property="og:url" content="https://tikapro.id/en/features/">
     <meta property="og:title" content="All Features - TikaPro Accounting Platform">
     <meta property="og:description" content="Explore TikaPro features: invoicing, accounting reports, bank reconciliation, expense management, inventory, purchase orders, and API integrations.">
-    <meta property="og:image" content="http://localhost:1313/logotikapro.png">
+    <meta property="og:image" content="https://tikapro.id/logotikapro.png">
     <meta property="og:site_name" content="TikaPro">
     <meta property="og:locale" content="en_EN">
 
@@ -45,7 +45,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="All Features - TikaPro Accounting Platform">
     <meta name="twitter:description" content="Explore TikaPro features: invoicing, accounting reports, bank reconciliation, expense management, inventory, purchase orders, and API integrations.">
-    <meta name="twitter:image" content="http://localhost:1313/logotikapro.png">
+    <meta name="twitter:image" content="https://tikapro.id/logotikapro.png">
 
     
     <script type="application/ld+json">
@@ -54,8 +54,8 @@
         "@graph": [
             {
                 "@type": "WebPage",
-                "@id": "http:\/\/localhost:1313\/en\/features\/",
-                "url": "http:\/\/localhost:1313\/en\/features\/",
+                "@id": "https:\/\/tikapro.id\/en\/features\/",
+                "url": "https:\/\/tikapro.id\/en\/features\/",
                 "name": "All Features - TikaPro Accounting Platform",
                 "description": "Explore TikaPro features: invoicing, accounting reports, bank reconciliation, expense management, inventory, purchase orders, and API integrations.",
                 "inLanguage": "en",
@@ -104,13 +104,13 @@
                         "@type": "ListItem",
                         "position": 1,
                         "name": "Home",
-                        "item": "http:\/\/localhost:1313\/en\/"
+                        "item": "https:\/\/tikapro.id\/en\/"
                     },
                     {
                         "@type": "ListItem",
                         "position": 2,
                         "name": "All Features",
-                        "item": "http:\/\/localhost:1313\/en\/features\/"
+                        "item": "https:\/\/tikapro.id\/en\/features\/"
                     }
                 ]
             }
@@ -609,6 +609,79 @@ h1, h2, h3, h4, h5, h6 {
         padding: 2rem 1rem;
     }
 }
+
+ 
+.whatsapp-float {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    z-index: 990;
+    text-decoration: none;
+}
+
+.whatsapp-float-text {
+    background-color: var(--white);
+    color: var(--text-color);
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-size: 0.9rem;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: box-shadow 0.2s ease;
+}
+
+.whatsapp-float-icon {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whatsapp-float:hover .whatsapp-float-icon {
+    transform: scale(1.08);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.whatsapp-float:hover .whatsapp-float-text {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-float-icon i {
+    color: var(--white);
+    font-size: 28px;
+}
+
+@media (max-width: 480px) {
+    .whatsapp-float {
+        bottom: 1rem;
+        right: 1rem;
+        gap: 0.5rem;
+    }
+
+    .whatsapp-float-text {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.8rem;
+    }
+
+    .whatsapp-float-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .whatsapp-float-icon i {
+        font-size: 24px;
+    }
+}
     </style>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
@@ -634,6 +707,7 @@ h1, h2, h3, h4, h5, h6 {
                         </div>
                     </div>
                     <a href="https://blog.tikapro.id" class="nav-link">Blog</a>
+                    <a href="https://help.tikapro.id" class="nav-link">Help Center</a>
                     <a href="/en/#about-us" class="nav-link">About Us</a>
                     <a href="/en/#contact-section" class="nav-link">Contact</a>
                 </div>
@@ -641,9 +715,9 @@ h1, h2, h3, h4, h5, h6 {
             <div class="navbar-right">
                 <div class="lang-switcher">
                     
-                    <a href="http://localhost:1313/id/features/" class="lang-btn" lang="id"><span class="fi fi-id lang-flag"></span>Bahasa</a>
+                    <a href="https://tikapro.id/id/features/" class="lang-btn" lang="id"><span class="fi fi-id lang-flag"></span>Bahasa</a>
                     
-                    <a href="http://localhost:1313/en/features/" class="lang-btn active" lang="en"><span class="fi fi-gb lang-flag"></span>English</a>
+                    <a href="https://tikapro.id/en/features/" class="lang-btn active" lang="en"><span class="fi fi-gb lang-flag"></span>English</a>
                     
                 </div>
                 <a href="https://app.tikadata.com/login" class="nav-link" target="_blank" rel="noopener noreferrer">Login</a>
@@ -663,13 +737,13 @@ h1, h2, h3, h4, h5, h6 {
             <span class="mobile-lang-label">Language:</span>
             <div class="lang-switcher">
                 
-                <a href="http://localhost:1313/id/features/" class="lang-btn" lang="id"><span class="fi fi-id lang-flag"></span>Bahasa</a>
+                <a href="https://tikapro.id/id/features/" class="lang-btn" lang="id"><span class="fi fi-id lang-flag"></span>Bahasa</a>
                 
-                <a href="http://localhost:1313/en/features/" class="lang-btn active" lang="en"><span class="fi fi-gb lang-flag"></span>English</a>
+                <a href="https://tikapro.id/en/features/" class="lang-btn active" lang="en"><span class="fi fi-gb lang-flag"></span>English</a>
                 
             </div>
         </div>
-        <a href="/en/#features" class="nav-link">Products</a>
+        <a href="/en/#feature-reports" class="nav-link">Products</a>
         <div class="mobile-submenu">
             <a href="/en/#feature-reports">Accounting Reports</a>
             <a href="/en/#feature-bills-expense">Bills &amp; Expense Management</a>
@@ -677,6 +751,7 @@ h1, h2, h3, h4, h5, h6 {
             <a href="/en/features/" style="font-weight: 600; color: var(--primary-color);">All Features</a>
         </div>
         <a href="https://blog.tikapro.id" class="nav-link">Blog</a>
+        <a href="https://help.tikapro.id" class="nav-link">Help Center</a>
         <a href="/en/#about-us" class="nav-link">About Us</a>
         <a href="/en/#contact-section" class="nav-link">Contact</a>
         <div class="mobile-actions">
@@ -749,6 +824,12 @@ h1, h2, h3, h4, h5, h6 {
             <p>© 2026 PT Tika Data Teknologi. Built with care in Bali. All rights reserved.</p>
         </div>
     </footer>
+
+    <a href="https://wa.me/6281325763731" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <span class="whatsapp-float-text">Need help? Chat with us.</span>
+        <span class="whatsapp-float-icon"><i class="fab fa-whatsapp"></i></span>
+    </a>
+
     <script src="/js/script.js"></script>
 </body>
 </html>

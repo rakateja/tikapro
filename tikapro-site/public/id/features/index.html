@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<head>
     
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J79PPSRWJ2"></script>
     <script>
@@ -15,14 +15,14 @@
     <meta name="description" content="Jelajahi fitur lengkap TikaPro: invoice, laporan akuntansi, rekonsiliasi bank, manajemen pengeluaran, inventaris, purchase order, dan integrasi API.">
     <meta name="keywords" content="fitur software akuntansi, software invoice, rekonsiliasi bank, manajemen pengeluaran, laporan akuntansi, software purchase order, manajemen inventaris, pelacakan proyek keuangan, integrasi API, TikaPro">
     <meta name="author" content="PT Tika Data Teknologi">
-    <link rel="canonical" href="http://localhost:1313/id/features/">
+    <link rel="canonical" href="https://tikapro.id/id/features/">
     
-    <link rel="alternate" hreflang="id" href="http://localhost:1313/id/features/">
+    <link rel="alternate" hreflang="id" href="https://tikapro.id/id/features/">
     
-    <link rel="alternate" hreflang="en" href="http://localhost:1313/en/features/">
+    <link rel="alternate" hreflang="en" href="https://tikapro.id/en/features/">
     
     
-    <link rel="alternate" hreflang="x-default" href="http://localhost:1313/en/features/">
+    <link rel="alternate" hreflang="x-default" href="https://tikapro.id/en/features/">
     
 
     
@@ -34,10 +34,10 @@
 
     
     <meta property="og:type" content="website">
-    <meta property="og:url" content="http://localhost:1313/id/features/">
+    <meta property="og:url" content="https://tikapro.id/id/features/">
     <meta property="og:title" content="Semua Fitur - TikaPro Platform Akuntansi">
     <meta property="og:description" content="Jelajahi fitur lengkap TikaPro: invoice, laporan akuntansi, rekonsiliasi bank, manajemen pengeluaran, inventaris, purchase order, dan integrasi API.">
-    <meta property="og:image" content="http://localhost:1313/logotikapro.png">
+    <meta property="og:image" content="https://tikapro.id/logotikapro.png">
     <meta property="og:site_name" content="TikaPro">
     <meta property="og:locale" content="id_ID">
 
@@ -45,7 +45,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Semua Fitur - TikaPro Platform Akuntansi">
     <meta name="twitter:description" content="Jelajahi fitur lengkap TikaPro: invoice, laporan akuntansi, rekonsiliasi bank, manajemen pengeluaran, inventaris, purchase order, dan integrasi API.">
-    <meta name="twitter:image" content="http://localhost:1313/logotikapro.png">
+    <meta name="twitter:image" content="https://tikapro.id/logotikapro.png">
 
     
     <script type="application/ld+json">
@@ -54,8 +54,8 @@
         "@graph": [
             {
                 "@type": "WebPage",
-                "@id": "http:\/\/localhost:1313\/id\/features\/",
-                "url": "http:\/\/localhost:1313\/id\/features\/",
+                "@id": "https:\/\/tikapro.id\/id\/features\/",
+                "url": "https:\/\/tikapro.id\/id\/features\/",
                 "name": "Semua Fitur - TikaPro Platform Akuntansi",
                 "description": "Jelajahi fitur lengkap TikaPro: invoice, laporan akuntansi, rekonsiliasi bank, manajemen pengeluaran, inventaris, purchase order, dan integrasi API.",
                 "inLanguage": "id",
@@ -104,13 +104,13 @@
                         "@type": "ListItem",
                         "position": 1,
                         "name": "Beranda",
-                        "item": "http:\/\/localhost:1313\/id\/"
+                        "item": "https:\/\/tikapro.id\/id\/"
                     },
                     {
                         "@type": "ListItem",
                         "position": 2,
                         "name": "Semua Fitur",
-                        "item": "http:\/\/localhost:1313\/id\/features\/"
+                        "item": "https:\/\/tikapro.id\/id\/features\/"
                     }
                 ]
             }
@@ -609,6 +609,79 @@ h1, h2, h3, h4, h5, h6 {
         padding: 2rem 1rem;
     }
 }
+
+ 
+.whatsapp-float {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    z-index: 990;
+    text-decoration: none;
+}
+
+.whatsapp-float-text {
+    background-color: var(--white);
+    color: var(--text-color);
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-size: 0.9rem;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: box-shadow 0.2s ease;
+}
+
+.whatsapp-float-icon {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whatsapp-float:hover .whatsapp-float-icon {
+    transform: scale(1.08);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.whatsapp-float:hover .whatsapp-float-text {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-float-icon i {
+    color: var(--white);
+    font-size: 28px;
+}
+
+@media (max-width: 480px) {
+    .whatsapp-float {
+        bottom: 1rem;
+        right: 1rem;
+        gap: 0.5rem;
+    }
+
+    .whatsapp-float-text {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.8rem;
+    }
+
+    .whatsapp-float-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .whatsapp-float-icon i {
+        font-size: 24px;
+    }
+}
     </style>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
@@ -634,6 +707,7 @@ h1, h2, h3, h4, h5, h6 {
                         </div>
                     </div>
                     <a href="https://blog.tikapro.id" class="nav-link">Blog</a>
+                    <a href="https://help.tikapro.id" class="nav-link">Pusat Bantuan</a>
                     <a href="/id/#about-us" class="nav-link">Tentang Kami</a>
                     <a href="/id/#contact-section" class="nav-link">Kontak</a>
                 </div>
@@ -641,9 +715,9 @@ h1, h2, h3, h4, h5, h6 {
             <div class="navbar-right">
                 <div class="lang-switcher">
                     
-                    <a href="http://localhost:1313/id/features/" class="lang-btn active" lang="id"><span class="fi fi-id lang-flag"></span>Bahasa</a>
+                    <a href="https://tikapro.id/id/features/" class="lang-btn active" lang="id"><span class="fi fi-id lang-flag"></span>Bahasa</a>
                     
-                    <a href="http://localhost:1313/en/features/" class="lang-btn" lang="en"><span class="fi fi-gb lang-flag"></span>English</a>
+                    <a href="https://tikapro.id/en/features/" class="lang-btn" lang="en"><span class="fi fi-gb lang-flag"></span>English</a>
                     
                 </div>
                 <a href="https://app.tikadata.com/login" class="nav-link" target="_blank" rel="noopener noreferrer">Masuk</a>
@@ -663,13 +737,13 @@ h1, h2, h3, h4, h5, h6 {
             <span class="mobile-lang-label">Language:</span>
             <div class="lang-switcher">
                 
-                <a href="http://localhost:1313/id/features/" class="lang-btn active" lang="id"><span class="fi fi-id lang-flag"></span>Bahasa</a>
+                <a href="https://tikapro.id/id/features/" class="lang-btn active" lang="id"><span class="fi fi-id lang-flag"></span>Bahasa</a>
                 
-                <a href="http://localhost:1313/en/features/" class="lang-btn" lang="en"><span class="fi fi-gb lang-flag"></span>English</a>
+                <a href="https://tikapro.id/en/features/" class="lang-btn" lang="en"><span class="fi fi-gb lang-flag"></span>English</a>
                 
             </div>
         </div>
-        <a href="/id/#features" class="nav-link">Produk</a>
+        <a href="/id/#feature-reports" class="nav-link">Produk</a>
         <div class="mobile-submenu">
             <a href="/id/#feature-reports">Laporan Akuntansi</a>
             <a href="/id/#feature-bills-expense">Manajemen Tagihan &amp; Pengeluaran</a>
@@ -677,6 +751,7 @@ h1, h2, h3, h4, h5, h6 {
             <a href="/id/features/" style="font-weight: 600; color: var(--primary-color);">Semua Fitur</a>
         </div>
         <a href="https://blog.tikapro.id" class="nav-link">Blog</a>
+        <a href="https://help.tikapro.id" class="nav-link">Pusat Bantuan</a>
         <a href="/id/#about-us" class="nav-link">Tentang Kami</a>
         <a href="/id/#contact-section" class="nav-link">Kontak</a>
         <div class="mobile-actions">
@@ -749,6 +824,12 @@ h1, h2, h3, h4, h5, h6 {
             <p>© 2026 PT Tika Data Teknologi. Dibuat dengan penuh cinta di Bali. Semua hak dilindungi.</p>
         </div>
     </footer>
+
+    <a href="https://wa.me/6281325763731" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <span class="whatsapp-float-text">Need help? Chat with us.</span>
+        <span class="whatsapp-float-icon"><i class="fab fa-whatsapp"></i></span>
+    </a>
+
     <script src="/js/script.js"></script>
 </body>
 </html>

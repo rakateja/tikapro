@@ -26,7 +26,6 @@ hero_description: "Stop doing finance work by hand. TikaPro brings your <strong>
 hero_cta: "Request a Demo"
 
 # Features Overview
-features_title: "What We Offer"
 feature_reports_title: "Accounting Reports"
 feature_reports_desc: "Balance sheets, P&L, and trial balance reports generated in real time."
 feature_bills_title: "Bills & Expense Management"

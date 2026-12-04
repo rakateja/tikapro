@@ -2,32 +2,78 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/en/features/</loc>
+    <loc>https://tikapro.id/en/purchase-order-software/</loc>
+    <lastmod>2026-09-28T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link
                 rel="alternate"
                 hreflang="id"
-                href="http://localhost:1313/id/features/"
+                href="https://tikapro.id/id/purchase-order-software/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/features/"
+                href="https://tikapro.id/en/purchase-order-software/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/</loc>
+    <loc>https://tikapro.id/en/</loc>
+    <lastmod>2026-09-28T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link
                 rel="alternate"
                 hreflang="id"
-                href="http://localhost:1313/id/"
+                href="https://tikapro.id/id/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/"
+                href="https://tikapro.id/en/"
+                />
+  </url><url>
+    <loc>https://tikapro.id/en/resources/bali/</loc>
+    <lastmod>2026-09-26T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="id"
+                href="https://tikapro.id/id/resources/bali/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tikapro.id/en/resources/bali/"
+                />
+  </url><url>
+    <loc>https://tikapro.id/en/resources/lombok/</loc>
+    <lastmod>2026-09-26T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="id"
+                href="https://tikapro.id/id/resources/lombok/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tikapro.id/en/resources/lombok/"
+                />
+  </url><url>
+    <loc>https://tikapro.id/en/features/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="id"
+                href="https://tikapro.id/id/features/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tikapro.id/en/features/"
                 />
   </url>
 </urlset>

@@ -2,16 +2,38 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>TikaPro - Laporan Keuangan Otomatis, Rekonsiliasi Bank &amp; Invoice Otomatis</title>
-    <link>http://localhost:1313/id/</link>
+    <link>https://tikapro.id/id/</link>
     <description>Recent content on TikaPro - Laporan Keuangan Otomatis, Rekonsiliasi Bank &amp; Invoice Otomatis</description>
     <generator>Hugo</generator>
     <language>id</language>
-    <atom:link href="http://localhost:1313/id/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 28 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://tikapro.id/id/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Software Purchase Order (PO) untuk UKM | TikaPro</title>
+      <link>https://tikapro.id/id/purchase-order-software/</link>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://tikapro.id/id/purchase-order-software/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Konsultan Pajak &amp; Akuntan di Mataram &amp; Lombok | TikaPro</title>
+      <link>https://tikapro.id/id/resources/lombok/</link>
+      <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://tikapro.id/id/resources/lombok/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Konsultan Pajak &amp; Kantor Akuntan di Bali | TikaPro</title>
+      <link>https://tikapro.id/id/resources/bali/</link>
+      <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://tikapro.id/id/resources/bali/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Semua Fitur - TikaPro Platform Akuntansi</title>
-      <link>http://localhost:1313/id/features/</link>
+      <link>https://tikapro.id/id/features/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/id/features/</guid>
+      <guid>https://tikapro.id/id/features/</guid>
       <description></description>
     </item>
   </channel>
