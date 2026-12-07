@@ -1,7 +1,7 @@
 baseURL = 'https://tikapro.id/'
 enableRobotsTXT = true
 disableKinds = ['taxonomy', 'term']
-defaultContentLanguage = 'en'
+defaultContentLanguage = 'id'
 defaultContentLanguageInSubdir = true
 
 [languages]
