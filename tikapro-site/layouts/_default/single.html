@@ -342,8 +342,13 @@ h1, h2, h3, h4, h5, h6 {
     transition: background-color 0.3s ease;
 }
 
+.cta-button i {
+    margin-right: 0.5rem;
+}
+
 .cta-button:hover {
     background-color: var(--primary-hover);
+    text-decoration: underline;
 }
 
 /* Features Page Hero */
@@ -810,7 +815,7 @@ h1, h2, h3, h4, h5, h6 {
     <section class="features-cta">
         <h2>{{ i18n "allfeatures_cta_title" }}</h2>
         <p>{{ i18n "allfeatures_cta_desc" }}</p>
-        <a href="https://app.tikadata.com/register" class="cta-button">{{ i18n "allfeatures_cta_button" }}</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGPvyYumrj3-ELkutN77IQHoQvCXG1jdAX8mTVjV0kEitrYw/viewform?pli=1" class="cta-button" target="_blank" rel="noopener noreferrer"><i class="fas fa-calendar-check" aria-hidden="true"></i>{{ i18n "allfeatures_cta_button" }}</a>
     </section>
 
     <footer class="footer">

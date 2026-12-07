@@ -331,8 +331,13 @@ h1, h2, h3, h4, h5, h6 {
     transition: background-color 0.3s ease;
 }
 
+.cta-button i {
+    margin-right: 0.5rem;
+}
+
 .cta-button:hover {
     background-color: var(--primary-hover);
+    text-decoration: underline;
 }
 
 /* Feature Page Hero */
@@ -383,6 +388,7 @@ h1, h2, h3, h4, h5, h6 {
 .cta-button.secondary:hover {
     background: var(--secondary-color);
     color: var(--white);
+    text-decoration: none;
 }
 
 /* Feature Page Sections */
@@ -1078,7 +1084,7 @@ h1, h2, h3, h4, h5, h6 {
         <h1>{{ .Params.heading }}</h1>
         <p>{{ .Params.subtitle }}</p>
         <div class="fp-cta-row">
-            <a href="https://app.tikadata.com/register" class="cta-button">{{ .Params.cta_primary }}</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGPvyYumrj3-ELkutN77IQHoQvCXG1jdAX8mTVjV0kEitrYw/viewform?pli=1" class="cta-button" target="_blank" rel="noopener noreferrer"><i class="fas fa-calendar-check" aria-hidden="true"></i>{{ .Params.cta_primary }}</a>
             <a href="#how-it-works" class="cta-button secondary">{{ .Params.cta_secondary }}</a>
         </div>
     </section>
@@ -1227,7 +1233,7 @@ h1, h2, h3, h4, h5, h6 {
     <section class="fp-final-cta">
         <h2>{{ .Params.cta_title }}</h2>
         <p>{{ .Params.cta_desc }}</p>
-        <a href="https://app.tikadata.com/register" class="cta-button">{{ .Params.cta_primary }}</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGPvyYumrj3-ELkutN77IQHoQvCXG1jdAX8mTVjV0kEitrYw/viewform?pli=1" class="cta-button" target="_blank" rel="noopener noreferrer"><i class="fas fa-calendar-check" aria-hidden="true"></i>{{ .Params.cta_primary }}</a>
     </section>
 
     <!-- Contact -->
