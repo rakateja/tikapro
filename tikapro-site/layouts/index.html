@@ -312,7 +312,18 @@ h1, h2, h3, h4, h5, h6 {
 
 .hero-content {
     flex: 1;
-    min-width: 400px;
+    min-width: 0;
+}
+
+.hero-image {
+    flex: 1.2;
+    min-width: 0;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .hero h1 {
@@ -789,9 +800,9 @@ h1, h2, h3, h4, h5, h6 {
         gap: 1.5rem;
     }
 
-    .hero-content {
-        min-width: unset;
-        flex: 1;
+    .hero-content,
+    .hero-image {
+        flex: none;
         width: 100%;
     }
 
@@ -1029,6 +1040,9 @@ h1, h2, h3, h4, h5, h6 {
                 <h1>{{ i18n "hero_title" | safeHTML }}</h1>
                 <p>{{ i18n "hero_description" | safeHTML }}</p>
                 <a href="https://app.tikadata.com/register" class="cta-button">{{ i18n "hero_cta" }}</a>
+            </div>
+            <div class="hero-image">
+                <img src="/images/TikaPro-Hero-{{ upper .Site.Language.Lang }}.webp" alt="{{ i18n "hero_img_alt" }}" width="2400" height="1800" fetchpriority="high">
             </div>
         </div>
     </section>

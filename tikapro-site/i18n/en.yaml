@@ -26,6 +26,8 @@ hero_title: "All-in-One Accounting Software<br>That Automates Your Finance Opera
 hero_description: "Stop doing finance work by hand. TikaPro brings your <strong>financial reports</strong>, <strong>vendor bills</strong>, <strong>expenses</strong>, <strong>revenue</strong>, and <strong>inventory</strong> into one place — and automates the repetitive tasks for you."
 hero_cta: "Request a Demo"
 
+hero_img_alt: "TikaPro connects bank reconciliation, month-end close, sales, purchases, reports, and POS integration"
+
 # Features Overview
 feature_reports_title: "Accounting Reports"
 feature_reports_desc: "Balance sheets, P&L, and trial balance reports generated in real time."
