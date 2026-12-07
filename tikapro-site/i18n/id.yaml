@@ -18,6 +18,7 @@ nav_signup: "Daftar"
 nav_product_reports: "Laporan Akuntansi"
 nav_product_bills_expense: "Manajemen Tagihan & Pengeluaran"
 nav_product_sales: "Pencatatan Penjualan Harian"
+nav_product_bank_recon: "Rekonsiliasi Bank"
 nav_product_all_features: "Semua Fitur"
 
 # Hero
@@ -68,6 +69,15 @@ sales_list_3: "Pengakuan pendapatan sesuai pengiriman atau penyelesaian layanan"
 sales_list_4: "Entri jurnal otomatis ke buku besar Anda"
 sales_list_5: "Laporan tren harian, mingguan, dan bulanan"
 sales_img_alt: "Pencatatan Penjualan Harian"
+
+# Feature Detail: Bank Reconciliation
+bankrecon_detail_title: "Rekonsiliasi Bank & Tutup Buku Bulanan"
+bankrecon_detail_desc: "Tutup buku lebih cepat. TikaPro mencatat transaksi rutin, mengulang jurnal berkala, dan merekonsiliasi mutasi bank secara otomatis, sehingga tutup buku cukup dengan pengecekan singkat, bukan kerja manual berhari-hari."
+bankrecon_list_1: "Transaksi otomatis dengan aturan bank"
+bankrecon_list_2: "Jurnal manual berulang untuk entri rutin"
+bankrecon_list_3: "Rekonsiliasi bank otomatis"
+bankrecon_list_4: "Cocokkan atau buat transaksi langsung dari setiap baris mutasi bank"
+bankrecon_img_alt: "Layar rekonsiliasi bank yang mencocokkan transaksi bank dengan catatan pengeluaran"
 
 # Benefits
 benefits_title: "Mengapa Memilih Kami"

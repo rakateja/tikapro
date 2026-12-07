@@ -18,6 +18,7 @@ nav_signup: "Sign Up"
 nav_product_reports: "Accounting Reports"
 nav_product_bills_expense: "Bills & Expense Management"
 nav_product_sales: "Daily Sales Recording"
+nav_product_bank_recon: "Bank Reconciliation"
 nav_product_all_features: "All Features"
 
 # Hero
@@ -67,6 +68,15 @@ sales_list_3: "Revenue recognition aligned with delivery or service completion"
 sales_list_4: "Automatic journal entries to your ledger"
 sales_list_5: "Daily, weekly, and monthly trend reports"
 sales_img_alt: "Daily Sales Recording"
+
+# Feature Detail: Bank Reconciliation
+bankrecon_detail_title: "Bank Reconciliation & Month-End Close"
+bankrecon_detail_desc: "Close your books faster. TikaPro records routine transactions, repeats your recurring journals, and reconciles your bank statements automatically, so month-end is a quick review instead of days of manual work."
+bankrecon_list_1: "Auto-create transactions with bank rules"
+bankrecon_list_2: "Repeating manual journals for recurring entries"
+bankrecon_list_3: "Automatic bank reconciliation"
+bankrecon_list_4: "Match or create transactions from each bank statement line"
+bankrecon_img_alt: "Bank reconciliation screen matching bank transactions with recorded expenses"
 
 # Benefits
 benefits_title: "Why Choose Us"

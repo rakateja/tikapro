@@ -505,7 +505,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Benefits Section */
 .benefits {
-    background: #f8f9fa;
+    background: #fff;
     padding: 2rem 1rem;
 }
 
@@ -963,6 +963,7 @@ h1, h2, h3, h4, h5, h6 {
                     <div class="dropdown">
                         <a href="#" class="nav-link dropdown-toggle">{{ i18n "nav_products" }} <i class="fas fa-chevron-down"></i></a>
                         <div class="dropdown-menu">
+                            <a href="#feature-bank-recon" class="dropdown-item">{{ i18n "nav_product_bank_recon" }}</a>
                             <a href="#feature-reports" class="dropdown-item">{{ i18n "nav_product_reports" }}</a>
                             <a href="#feature-bills-expense" class="dropdown-item">{{ i18n "nav_product_bills_expense" }}</a>
                             <a href="#feature-sales" class="dropdown-item">{{ i18n "nav_product_sales" }}</a>
@@ -1003,8 +1004,9 @@ h1, h2, h3, h4, h5, h6 {
                 {{ end }}
             </div>
         </div>
-        <a href="#feature-reports" class="nav-link">{{ i18n "nav_products" }}</a>
+        <a href="#feature-bank-recon" class="nav-link">{{ i18n "nav_products" }}</a>
         <div class="mobile-submenu">
+            <a href="#feature-bank-recon">{{ i18n "nav_product_bank_recon" }}</a>
             <a href="#feature-reports">{{ i18n "nav_product_reports" }}</a>
             <a href="#feature-bills-expense">{{ i18n "nav_product_bills_expense" }}</a>
             <a href="#feature-sales">{{ i18n "nav_product_sales" }}</a>
@@ -1031,9 +1033,28 @@ h1, h2, h3, h4, h5, h6 {
         </div>
     </section>
 
-    <!-- Feature: Accounting Reports -->
-    <section id="feature-reports" style="background: #fff;">
+    <!-- Feature: Bank Reconciliation & Month-End Close -->
+    <section id="feature-bank-recon" style="background: #fff;">
         <div class="feature-row">
+            <div class="feature-row-text">
+                <h2>{{ i18n "bankrecon_detail_title" }}</h2>
+                <p>{{ i18n "bankrecon_detail_desc" }}</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> {{ i18n "bankrecon_list_1" }}</li>
+                    <li><i class="fas fa-check-circle"></i> {{ i18n "bankrecon_list_2" }}</li>
+                    <li><i class="fas fa-check-circle"></i> {{ i18n "bankrecon_list_3" }}</li>
+                    <li><i class="fas fa-check-circle"></i> {{ i18n "bankrecon_list_4" }}</li>
+                </ul>
+            </div>
+            <div class="feature-row-image">
+                <img src="/images/bankrecon.png" alt="{{ i18n "bankrecon_img_alt" }}">
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Accounting Reports -->
+    <section id="feature-reports" style="background: var(--light-bg);">
+        <div class="feature-row reverse">
             <div class="feature-row-text">
                 <h2>{{ i18n "reports_detail_title" }}</h2>
                 <p>{{ i18n "reports_detail_desc" }}</p>
@@ -1051,8 +1072,8 @@ h1, h2, h3, h4, h5, h6 {
     </section>
 
     <!-- Feature: Bills & Expense Management -->
-    <section id="feature-bills-expense" style="background: var(--light-bg);">
-        <div class="feature-row reverse">
+    <section id="feature-bills-expense" style="background: #fff;">
+        <div class="feature-row">
             <div class="feature-row-text">
                 <h2>{{ i18n "bills_detail_title" }}</h2>
                 <p>{{ i18n "bills_detail_desc" }}</p>
