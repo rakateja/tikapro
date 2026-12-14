@@ -12,7 +12,7 @@
     {{ range .AllTranslations }}
     <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
     {{ end }}
-    <link rel="alternate" hreflang="x-default" href="{{ .Site.BaseURL }}">
+    {{ range .AllTranslations }}{{ if eq .Language.Lang "id" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
