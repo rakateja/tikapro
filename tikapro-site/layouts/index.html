@@ -33,7 +33,11 @@
     <meta property="og:url" content="{{ .Permalink }}">
     <meta property="og:title" content="{{ i18n "og_title" }}">
     <meta property="og:description" content="{{ i18n "og_description" }}">
-    <meta property="og:image" content="{{ .Site.BaseURL }}logotikapro.png">
+    <meta property="og:image" content="{{ "images/ogimage.jpg" | absURL }}">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="TikaPro: Percepat tutup buku bulanan. Akuntansi online all-in-one untuk retail &amp; hospitality.">
     <meta property="og:site_name" content="TikaPro">
     <meta property="og:locale" content="{{ .Site.Language.Lang }}_{{ upper .Site.Language.Lang }}">
 
@@ -41,7 +45,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ i18n "twitter_title" }}">
     <meta name="twitter:description" content="{{ i18n "twitter_description" }}">
-    <meta name="twitter:image" content="{{ .Site.BaseURL }}logotikapro.png">
+    <meta name="twitter:image" content="{{ "images/ogimage.jpg" | absURL }}">
+    <meta name="twitter:image:alt" content="TikaPro: Percepat tutup buku bulanan. Akuntansi online all-in-one untuk retail &amp; hospitality.">
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
