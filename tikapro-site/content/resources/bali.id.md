@@ -1,7 +1,10 @@
 ---
 title: "Konsultan Pajak & Kantor Akuntan di Bali | TikaPro"
 description: "Direktori konsultan pajak, kantor akuntan, dan jasa pembukuan di Bali – Denpasar, Canggu, Seminyak, Kuta, dan Sanur. Bandingkan layanan dan kunjungi websitenya."
-lastmod: 2026-09-26
+lastmod: 2026-12-14
+guide_url: "https://blog.tikapro.id/posts/bali-tax-accounting-services-foreigners/"
+guide_intro: "Baca panduan kami (dalam bahasa Inggris):"
+guide_label: "Layanan pajak dan akuntansi di Bali untuk warga asing"
 layout: "resources"
 directory: "bali_accounting_firms"
 region: "Bali"

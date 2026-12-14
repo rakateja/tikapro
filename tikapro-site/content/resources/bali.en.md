@@ -1,7 +1,10 @@
 ---
 title: "Accounting & Tax Firms in Bali: Directory | TikaPro"
 description: "Find accounting firms, tax consultants and bookkeeping services in Bali – Denpasar, Canggu, Seminyak, Kuta and Sanur. Compare services and visit their websites."
-lastmod: 2026-09-26
+lastmod: 2026-12-14
+guide_url: "https://blog.tikapro.id/posts/bali-tax-accounting-services-foreigners/"
+guide_intro: "New to Indonesian tax rules? Read our guide:"
+guide_label: "Tax and accounting services in Bali for foreigners"
 layout: "resources"
 directory: "bali_accounting_firms"
 region: "Bali"
