@@ -1,0 +1,58 @@
+    <!-- Google tag (gtag.js) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        (function () {
+            var GA_ID = 'G-J79PPSRWJ2';
+
+            // Send data only from the live site, not from localhost or *.pages.dev previews.
+            if (/^(www\.)?tikapro\.id$/.test(location.hostname)) {
+                var tag = document.createElement('script');
+                tag.async = true;
+                tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+                document.head.appendChild(tag);
+            }
+
+            // Short tracking links, e.g. https://tikapro.id/?ref=linkedin
+            // Links that already carry utm_* parameters are left for GA to read.
+            var SOURCES = {
+                linkedin:  ['linkedin', 'social'],
+                facebook:  ['facebook', 'social'],
+                instagram: ['instagram', 'social'],
+                threads:   ['threads', 'social'],
+                whatsapp:  ['whatsapp', 'social'],
+                invoice:   ['invoice_link', 'referral'],
+                email:     ['email', 'email']
+            };
+            var config = {};
+            var params = new URLSearchParams(location.search);
+            var ref = (params.get('ref') || '').toLowerCase();
+            if (!params.has('utm_source') && Object.prototype.hasOwnProperty.call(SOURCES, ref)) {
+                config.campaign_source = SOURCES[ref][0];
+                config.campaign_medium = SOURCES[ref][1];
+            }
+
+            gtag('js', new Date());
+            gtag('config', GA_ID, config);
+
+            // Lead and login clicks
+            var EVENTS = [
+                ['demo_click', /^https:\/\/docs\.google\.com\/forms\//],
+                ['whatsapp_click', /^https:\/\/wa\.me\//],
+                ['email_click', /^mailto:/],
+                ['login_click', /^https:\/\/app\.tikadata\.com\//]
+            ];
+            document.addEventListener('click', function (e) {
+                var link = e.target.closest && e.target.closest('a[href]');
+                if (!link) return;
+                var href = link.getAttribute('href');
+                EVENTS.forEach(function (ev) {
+                    if (!ev[1].test(href)) return;
+                    var area = link.closest('.mobile-menu, nav, header, footer, section');
+                    gtag('event', ev[0], {
+                        link_location: area ? (area.id || area.classList[0] || area.tagName.toLowerCase()) : 'page'
+                    });
+                });
+            }, true);
+        })();
+    </script>
