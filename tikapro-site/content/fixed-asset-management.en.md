@@ -11,6 +11,7 @@ cta_primary: "Request a Demo"
 cta_secondary: "See How It Works"
 
 steps:
+  plain: true
   title: "How It Works"
   lead: "Three steps to manage a fixed asset, from purchase until you stop using it."
   items:
@@ -22,6 +23,7 @@ steps:
       desc: "When an asset is sold or retired, TikaPro works out its book value and the gain or loss on disposal, then records the journal entry."
 
 accounting:
+  plain: true
   title: "Example Journal Entries"
   lead: "Equipment costing Rp 60,000,000 with a 4-year useful life, straight-line method, no residual value."
   items:
@@ -38,6 +40,7 @@ accounting:
             Cr  Equipment                    60,000,000
             Cr  Gain on Disposal              5,000,000
 
+faq_open: true
 faq_title: "Frequently Asked Questions"
 faqs:
   - q: "What is fixed asset management?"

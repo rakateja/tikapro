@@ -11,6 +11,7 @@ cta_primary: "Minta Demo"
 cta_secondary: "Lihat Cara Kerjanya"
 
 steps:
+  plain: true
   title: "Cara Kerjanya"
   lead: "Tiga langkah untuk mengelola aset tetap, dari pembelian sampai tidak lagi digunakan."
   items:
@@ -22,6 +23,7 @@ steps:
       desc: "Saat aset dijual atau tidak dipakai lagi, TikaPro menghitung nilai buku serta laba atau rugi pelepasan, lalu mencatat jurnalnya."
 
 accounting:
+  plain: true
   title: "Contoh Jurnal"
   lead: "Peralatan senilai Rp 60.000.000 dengan masa manfaat 4 tahun, metode garis lurus, tanpa nilai residu."
   items:
@@ -38,6 +40,7 @@ accounting:
             Cr  Peralatan                    60.000.000
             Cr  Laba Pelepasan Aset           5.000.000
 
+faq_open: true
 faq_title: "Pertanyaan Umum"
 faqs:
   - q: "Apa itu manajemen aset tetap?"

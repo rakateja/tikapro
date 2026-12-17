@@ -488,6 +488,7 @@ h1, h2, h3, h4, h5, h6 {
     margin: 0 auto;
 }
 
+.fp-steps.plain li,
 .fp-steps.vertical li {
     border: 1px solid #d1d5db;
     box-shadow: none;
@@ -1134,7 +1135,7 @@ h1, h2, h3, h4, h5, h6 {
         <div class="fp-inner">
             <h2>{{ .title }}</h2>
             <p class="fp-lead">{{ .lead }}</p>
-            <ol class="fp-steps{{ if .vertical }} vertical{{ end }}">
+            <ol class="fp-steps{{ if .vertical }} vertical{{ end }}{{ if .plain }} plain{{ end }}">
                 {{ range .items }}
                 <li>
                     <h3>{{ .title }}</h3>
