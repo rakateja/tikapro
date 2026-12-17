@@ -481,6 +481,18 @@ h1, h2, h3, h4, h5, h6 {
     color: #4B5563;
 }
 
+.fp-steps.vertical {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.fp-steps.vertical li {
+    border: 1px solid #d1d5db;
+    box-shadow: none;
+}
+
 .fp-feature {
     display: flex;
     gap: 3rem;
@@ -629,12 +641,18 @@ h1, h2, h3, h4, h5, h6 {
     margin: 0 auto;
 }
 
-.fp-faq details {
+.fp-faq details,
+.fp-faq-item {
     background: var(--white);
     border: 1px solid #e5e7eb;
     border-radius: 8px;
     padding: 1rem 1.25rem;
     margin-bottom: 0.75rem;
+}
+
+.fp-faq-item h3 {
+    font-size: 1rem;
+    color: var(--secondary-color);
 }
 
 .fp-faq summary {
@@ -643,7 +661,8 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--secondary-color);
 }
 
-.fp-faq details p {
+.fp-faq details p,
+.fp-faq-item p {
     margin-top: 0.75rem;
     color: #4B5563;
 }
@@ -1110,7 +1129,7 @@ h1, h2, h3, h4, h5, h6 {
         <div class="fp-inner">
             <h2>{{ .title }}</h2>
             <p class="fp-lead">{{ .lead }}</p>
-            <ol class="fp-steps">
+            <ol class="fp-steps{{ if .vertical }} vertical{{ end }}">
                 {{ range .items }}
                 <li>
                     <h3>{{ .title }}</h3>
@@ -1215,10 +1234,17 @@ h1, h2, h3, h4, h5, h6 {
             <h2>{{ $.Params.faq_title }}</h2>
             <div class="fp-faq">
                 {{ range . }}
+                {{ if $.Params.faq_open }}
+                <div class="fp-faq-item">
+                    <h3>{{ .q }}</h3>
+                    <p>{{ .a }}</p>
+                </div>
+                {{ else }}
                 <details>
                     <summary>{{ .q }}</summary>
                     <p>{{ .a }}</p>
                 </details>
+                {{ end }}
                 {{ end }}
             </div>
         </div>

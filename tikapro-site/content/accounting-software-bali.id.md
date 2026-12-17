@@ -35,6 +35,7 @@ problems:
       desc: "Lihat laba rugi, neraca, dan neraca saldo secara real time, lalu ekspor ke PDF atau Excel."
 
 steps:
+  vertical: true
   title: "Cara Kerjanya"
   lead: "Rutinitas sederhana agar tutup buku tidak memakan waktu."
   items:
@@ -64,6 +65,7 @@ accounting:
         Dr  Beban Komisi                    165.000
             Cr  Piutang - Travel Agent        1.100.000
 
+faq_open: true
 faq_title: "Pertanyaan yang Sering Diajukan"
 faqs:
   - q: "Apa software akuntansi terbaik di Bali untuk usaha kecil?"

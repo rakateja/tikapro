@@ -34,6 +34,7 @@ problems:
       desc: "View your profit and loss, balance sheet and trial balance in real time, and export to PDF or Excel."
 
 steps:
+  vertical: true
   title: "How It Works"
   lead: "A simple routine that keeps month-end short."
   items:
@@ -63,6 +64,7 @@ accounting:
         Dr  Commission Expense              165,000
             Cr  Receivable - Travel Agent     1,100,000
 
+faq_open: true
 faq_title: "Frequently Asked Questions"
 faqs:
   - q: "What is the best accounting software in Bali for a small business?"
