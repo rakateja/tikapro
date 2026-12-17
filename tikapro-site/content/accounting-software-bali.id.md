@@ -49,6 +49,7 @@ steps:
       desc: "Periksa hasilnya bersama akuntan Anda, lalu tutup buku bulanan."
 
 accounting:
+  plain: true
   title: "Contoh: Pemesanan Vila lewat Online Travel Agent"
   lead: "Tamu membayar Rp 1.100.000, termasuk pajak hotel (PBJT) 10%. Agen memotong komisi 15% lalu mentransfer sisanya."
   items:

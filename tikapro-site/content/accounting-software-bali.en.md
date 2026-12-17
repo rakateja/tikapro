@@ -48,6 +48,7 @@ steps:
       desc: "Check results with your accountant and close the month."
 
 accounting:
+  plain: true
   title: "Example: A Villa Booking Through an Online Travel Agent"
   lead: "The guest pays Rp 1,100,000, including 10% hotel tax (PBJT). The agent keeps a 15% commission and transfers the rest."
   items:

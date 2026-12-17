@@ -596,6 +596,11 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
 }
 
+.fp-callout.plain {
+    border: 1px solid #d1d5db;
+    box-shadow: none;
+}
+
 .fp-callout h3 {
     color: var(--secondary-color);
     margin-bottom: 0.5rem;
@@ -1202,7 +1207,7 @@ h1, h2, h3, h4, h5, h6 {
             <h2>{{ .title }}</h2>
             <p class="fp-lead">{{ .lead }}</p>
             {{ range .items }}
-            <div class="fp-callout">
+            <div class="fp-callout{{ if $.Params.accounting.plain }} plain{{ end }}">
                 <h3>{{ .title }}</h3>
                 <p>{{ .desc }}</p>
                 {{ with .journal }}<div class="fp-journal">{{ . }}</div>{{ end }}
