@@ -51,6 +51,14 @@
                             <span class="footer-product-desc">{{ i18n "footer_feature_asset_desc" }}</span>
                         </a>
                     </li>
+                    {{ with .Site.GetPage "/accounting-software-bali" }}
+                    <li>
+                        <a href="{{ .RelPermalink }}">
+                            <span class="footer-product-name">{{ i18n "footer_feature_bali" }}</span>
+                            <span class="footer-product-desc">{{ i18n "footer_feature_bali_desc" }}</span>
+                        </a>
+                    </li>
+                    {{ end }}
                 </ul>
             </div>
             <div class="footer-column">
